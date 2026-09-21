@@ -1,7 +1,7 @@
 ## 👋 Hi, I'm Ankit Singh
 
-🚀 Full-Stack Developer (MERN)  
-🎓 BCA Student @ Graphic Era Hill University (2026)  
+🚀 Full-Stack Developer (MERN)  || Aspiring Software Engineering 
+🎓 MCA Student  @ Graphic Era Deemed To be  University (2026)  
 🌍 Actively seeking Remote & International Opportunities  
 
 ---
