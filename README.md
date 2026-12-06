@@ -40,7 +40,7 @@ Live multi-user editing, syntax highlighting, room-based collaboration, real-tim
 ## 📫 Contact Me
 📧 Email: as5806801@gmail.com  
 💼 LinkedIn:https://www.linkedin.com/in/ankit-singh-55154b311/ 
-🌐 Portfolio: https://ankitsingh2004.github.io/-Personal-Portfolio/
+🌐 Portfolio: https://ankit-singh-portfolio-opal.vercel.app/
 
 ---
 ⭐ Let’s build something impactful together!
